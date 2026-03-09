@@ -1,0 +1,22 @@
+{
+  "title": "Real-Time BI Platform Monitoring",
+  "description": "Monitoring dashboard for streaming data pipeline",
+
+  "widgets": [
+    {
+      "type": "timeseries",
+      "title": "Kafka Consumer Lag",
+      "query": "avg:kafka.consumer_lag"
+    },
+    {
+      "type": "timeseries",
+      "title": "Spark Streaming Jobs",
+      "query": "avg:spark.streaming.jobs"
+    },
+    {
+      "type": "timeseries",
+      "title": "API Request Rate",
+      "query": "avg:api.requests"
+    }
+  ]
+}

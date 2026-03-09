@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: spark
+  namespace: data-platform
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: spark
+
+  template:
+    metadata:
+      labels:
+        app: spark
+
+    spec:
+      containers:
+      - name: spark
+        image: bitnami/spark:3.5
+
+        ports:
+        - containerPort: 7077

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env
+
+# Airflow
+airflow.db
+airflow-webserver.pid
+
+# Logs
+*.log
+monitoring/logs/
+
+# Data
+data/processed/
+data/checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

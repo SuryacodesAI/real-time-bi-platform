@@ -1,0 +1,14 @@
+Revenue = [Quantity] * [UnitPrice]
+
+DATETRUNC('month', [InvoiceDate])
+SUM([Revenue])
+
+Description
+SUM([Revenue])
+
+Country
+SUM([Revenue])
+
+CustomerID
+SUM([Revenue])
+COUNTD([InvoiceNo])

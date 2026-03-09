@@ -1,0 +1,13 @@
+realtime_bi_platform:
+  target: dev
+  outputs:
+
+    dev:
+      type: redshift
+      host: localhost
+      user: admin
+      password: password
+      port: 5439
+      dbname: analytics
+      schema: public
+      threads: 4

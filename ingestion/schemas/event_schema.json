@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "invoice_no": { "type": "string" },
+    "stock_code": { "type": "string" },
+    "description": { "type": "string" },
+    "quantity": { "type": "integer" },
+    "unit_price": { "type": "number" },
+    "customer_id": { "type": "integer" },
+    "country": { "type": "string" }
+  },
+  "required": [
+    "invoice_no",
+    "stock_code",
+    "description",
+    "quantity",
+    "unit_price",
+    "customer_id",
+    "country"
+  ]
+}

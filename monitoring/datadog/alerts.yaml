@@ -1,0 +1,16 @@
+alerts:
+
+  - name: kafka_consumer_lag
+    type: metric alert
+    query: "avg(last_5m):kafka.consumer_lag > 100"
+    message: "Kafka consumer lag is high. Check streaming pipeline."
+
+  - name: spark_job_failure
+    type: metric alert
+    query: "avg(last_5m):spark.job.failed > 0"
+    message: "Spark streaming job failure detected."
+
+  - name: api_error_rate
+    type: metric alert
+    query: "avg(last_5m):api.errors > 5"
+    message: "High API error rate detected."
